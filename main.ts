@@ -18,12 +18,24 @@
 // apology you were sending becomes consent to restart, and
 // the apology itself never leaves. The opening anchors
 // criterion 1 so the last words can land on "still unsent".
+//
+// Round-2 rebuild: v1 measured rank 569/5,360 (57.8604%),
+// outside the dev top-500 final seat — the consent twist
+// needed a parse step before the laugh. Na approved the
+// rebuild on 2026-12-12. New mechanism family
+// (honest-cruelty/scramble): eight candidates script-counted
+// 91-120 chars, scored twice in judge order; the line below
+// beat v1 in both scorings on criterion 2 (instant laugh in
+// one breath) with no saturated motif (no tabs inventory,
+// no later-is-fake, no buttons). "Honestly" hits the
+// sponsor's honest-popup framing literally, and "the
+// feature" lands last.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const popupLine =
-  "Restart required to install updates. You pressed Enter to " +
-  "send 'It was my fault.' We logged it as consent to " +
-  "restart; the apology is still unsent.";
+  "Restart required to install updates. We could wait for " +
+  "you to save. Honestly, watching you scramble is the " +
+  "feature.";
 
 const MAX_CHARS = 199;
 
